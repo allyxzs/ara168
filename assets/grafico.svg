@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Ishikawa 6M e causa-raiz do caso Pedidos chegando atrasados">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04122e"/><stop offset="1" stop-color="#0a2a5e"/></linearGradient><linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1000" height="560" fill="url(#fundo)"/>
+<rect x="14" y="14" width="972" height="532" rx="22" fill="none" stroke="#1d4ed8" stroke-width="1.5" opacity="0.7"/>
+<text x="500" y="52" text-anchor="middle" font-family="Verdana,sans-serif" font-size="25" font-weight="bold" fill="#e0f2fe">ARA 168 — Pedidos chegando atrasados</text>
+<text x="500" y="78" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">Ishikawa 6M · 8 causas · cobertura 100% · maturidade 90/100 · referência 2026-12-16</text>
+<line x1="70" y1="280" x2="760" y2="280" stroke="url(#neon)" stroke-width="5" stroke-linecap="round"/>
+<rect x="760" y="218" width="200" height="124" rx="18" fill="#0b2f66" stroke="#38bdf8" stroke-width="2"/>
+<text x="860" y="248" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" letter-spacing="2" fill="#7dd3fc">PROBLEMA</text>
+<text x="860" y="272" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12.5" fill="#e0f2fe">Na loja fictícia, 3 em</text>
+<text x="860" y="289" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12.5" fill="#e0f2fe">cada 10 pedidos chegam</text>
+<text x="860" y="306" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12.5" fill="#e0f2fe">depois do prazo prometido</text>
+<line x1="170" y1="280" x2="80" y2="152" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="80" cy="152" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="80" y="157" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">2</text>
+<text x="80" y="118" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Método</text>
+<text x="130" y="223" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Separação em lote único às 16h</text>
+<text x="99" y="180" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Sem prioridade por prazo de entre…</text>
+<line x1="370" y1="280" x2="280" y2="152" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="152" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="280" y="157" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">1</text>
+<text x="280" y="118" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Máquina</text>
+<text x="330" y="223" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Impressora de etiquetas lenta e ú…</text>
+<line x1="570" y1="280" x2="480" y2="152" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="480" cy="152" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="480" y="157" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">2</text>
+<text x="480" y="118" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Mão de obra</text>
+<text x="530" y="223" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Equipe de separação sem reforço n…</text>
+<text x="499" y="180" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Treinamento do novo sistema incom…</text>
+<line x1="170" y1="280" x2="80" y2="408" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="80" cy="408" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="80" y="413" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">1</text>
+<text x="80" y="460" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Material</text>
+<text x="130" y="345" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Caixas do tamanho certo acabam no…</text>
+<line x1="370" y1="280" x2="280" y2="408" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="408" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="280" y="413" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">1</text>
+<text x="280" y="460" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Medida</text>
+<text x="330" y="345" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Ninguém mede o horário real de sa…</text>
+<line x1="570" y1="280" x2="480" y2="408" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+<circle cx="480" cy="408" r="17" fill="#082a57" stroke="#38bdf8" stroke-width="2"/>
+<text x="480" y="413" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#e0f2fe">1</text>
+<text x="480" y="460" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#bae6fd">Meio ambiente</text>
+<text x="530" y="345" text-anchor="end" font-family="Verdana,sans-serif" font-size="10.5" fill="#93c5fd">Coleta da transportadora só passa…</text>
+<text x="500" y="500" text-anchor="middle" font-family="monospace" font-size="12" fill="#7dd3fc">5 porquês: profundidade 5 (completa) · quadrantes: fazer agora 2 · planejar 2 · quando sobrar tempo 1 · evitar 0</text>
+<text x="500" y="526" text-anchor="middle" font-family="Verdana,sans-serif" font-size="13.5" font-weight="bold" fill="#f0f9ff">Causa-raiz: Ninguém revisou o fluxo de expedição desde que o volume multiplicou por dez</text>
+</svg>

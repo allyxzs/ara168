@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo ARA 168 — árvore de causas">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="48" fill="#04122e" stroke="#38bdf8" stroke-width="3"/>
+<path d="M120 196 V70" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+<path d="M120 150 C90 140 74 122 70 96 M120 122 C150 112 166 94 170 68 M120 96 C98 88 86 74 84 54" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="88" r="15" fill="#082a57" stroke="#7dd3fc" stroke-width="4"/>
+<circle cx="170" cy="60" r="15" fill="#082a57" stroke="#7dd3fc" stroke-width="4"/>
+<circle cx="84" cy="46" r="13" fill="#082a57" stroke="#7dd3fc" stroke-width="4"/>
+<circle cx="120" cy="196" r="19" fill="url(#g)" stroke="#bae6fd" stroke-width="4"/>
+<text x="120" y="203" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#f0f9ff">5?</text>
+</svg>
